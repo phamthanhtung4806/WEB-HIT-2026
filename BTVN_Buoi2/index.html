@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giới thiệu bản thân</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>THÔNG TIN CÁ NHÂN</h1>
+      <nav>
+        <a href="#gioithieu">Giới thiệu</a>
+        |
+        <a href="#sothich">Sở thích</a>
+        |
+        <a href="#kynang">Kỹ năng</a>
+        |
+        <a href="#thoikhoabieu">Thời khóa biểu</a>
+        |
+        <a href="#lienhe">Liên hệ</a>
+        |
+      </nav>
+      <hr />
+    </header>
+    <section>
+      <div>
+        <img src="./images.jpg " alt="image" width="180" />
+      </div>
+      <div>
+        <h2>Thông tin cá nhân</h2>
+        <p><strong>Họ tên:</strong> Phạm Thanh Tùng</p>
+        <p><strong>Tuổi:</strong> 20</p>
+        <p><strong>Trường:</strong> Đại học Công nghiệp Hà Nội</p>
+        <p><strong>Ngành:</strong> Công nghệ thông tin</p>
+        <p><strong>Lớp:</strong> CNTT05</p>
+        <p><strong>Email:</strong> Thahtugg4806@gmail.com</p>
+        <p><strong>SĐT:</strong> 1234567890</p>
+      </div>
+    </section>
+    <hr />
+    <section id="gioithieu">
+      <article>
+        <h2>Giới thiệu bản thân</h2>
+        <p>
+          Xin chào, tôi là Phạm Thanh Tùng, sinh viên năm 3 ngành Công nghệ
+          thông tin tại Đại học Công nghiệp Hà Nội.
+        </p>
+        <p>
+          Tôi đam mê lập trình và phát triển phần mềm, đặc biệt là các ứng dụng
+          web và di động. Tôi luôn tìm kiếm cơ hội để học hỏi và phát triển kỹ
+          năng của mình trong lĩnh vực công nghệ.
+        </p>
+      </article>
+    </section>
+
+    <hr />
+    <section id="sothich">
+      <div>
+        <h2>Sở thích</h2>
+        <ul>
+          <li>Nghe nhạc</li>
+          <li>Lập trình</li>
+          <li>Cầu lông</li>
+          <li>Đọc sách</li>
+          <li>Bóng chuyền</li>
+        </ul>
+      </div>
+    </section>
+
+    <hr />
+    <section id="kynang">
+      <div>
+        <h2>Kỹ năng</h2>
+        <ol>
+          <li>C++</li>
+          <li>Java</li>
+          <li>HTML</li>
+          <li>Python</li>
+          <li>GIT & GitHub</li>
+        </ol>
+      </div>
+    </section>
+
+    <hr />
+    <section id="thoikhoabieu">
+      <h2>Thời khóa biểu</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Thứ</th>
+            <th>Môn học</th>
+            <th>Phòng</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="2">Thứ 2</td>
+            <td>HTML</td>
+            <td>A1-101</td>
+          </tr>
+          <tr>
+            <td>CSS</td>
+            <td>A1-102</td>
+          </tr>
+          <tr>
+            <td>Thứ 3</td>
+            <td>JavaScript</td>
+            <td>A1-201</td>
+          </tr>
+          <tr>
+            <td>Thứ 4</td>
+            <td>Python</td>
+            <td>A1-202</td>
+          </tr>
+          <tr>
+            <td>Thứ 5</td>
+            <td>C++</td>
+            <td>A1-301</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th colspan="3">Tổng cộng 5 buổi học</th>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <hr />
+    <section id="lienhe">
+      <div>
+        <h2>Form liên hệ</h2>
+        <form>
+          <label for="name">Họ tên:</label>
+          <br />
+          <input type="text " id="name" />
+          <br /><br />
+          <label for="email">Email:</label>
+          <br />
+          <input type="email " id="email" />
+          <br /><br />
+          <label for="matkhau">Mật khẩu:</label>
+          <br />
+          <input type="password" id="matkhau" />
+          <br /><br />
+          <p>Giới tính:</p>
+          <input type="radio" id="nam" name="gender" value="nam " />
+          <label for="nam">Nam</label>
+          <input type="radio" id="nu" name="gender" value="nữ " />
+          <label for="nu">Nữ</label>
+          <br /><br />
+          <p>Sở thích</p>
+          <input type="checkbox" id="laptrinh" name="sothich" />
+          <label for="laptrinh">Lập trình</label>
+          <input type="checkbox" id="nghenhac" name="sothich" />
+          <label for="nghenhac">Nghe nhạc</label>
+          <input type="checkbox" id="caulong" name="sothich" />
+          <label for="caulong">Cầu lông</label>
+          <br /><br />
+          <label for="nganhhoc">Ngành học</label>
+          <br />
+          <select id="nganhhoc">
+            <option>Công nghệ thông tin</option>
+            <option>Kỹ thuật phần mềm</option>
+            <option>Khoa học máy tính</option>
+          </select>
+        </form>
+        <br /><br />
+        <label for="gioithieu">Giới thiệu</label>
+        <br />
+        <textarea id="gioithieu" rows="5" cols="40"></textarea>
+        <br /><br />
+        <button type="submit">Gửi</button>
+      </div>
+    </section>
+    <hr />
+    <aside>
+      <h2>Liên hệ</h2>
+      <p>
+        <a href="https://www.facebook.com/pham.tung.312750/" target="_blank"
+          >Facebook</a
+        >
+      </p>
+      <p>
+        <a href="https://github.com/phamthanhtung4806" target="_blank"
+          >Github</a
+        >
+      </p>
+      <p>
+        <a href="mailto:thahtugg4806@gmail.com" target="_blank">Gmail</a>
+      </p>
+    </aside>
+    <hr />
+    <footer>
+      <p>&copy; 2024 Phạm Thanh Tùng.</p>
+    </footer>
+  </body>
+</html>
