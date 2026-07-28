@@ -22,7 +22,7 @@ body {
 .avatar {
   width: 150px;
   height: 150px;
-  border: 5px solid #7258c6;
+  border: 5px solid blue;
   border-radius: 50%;
   margin-bottom: 20px;
 }
@@ -59,12 +59,11 @@ body {
 
 .skill {
   display: inline-block;
-  border: 2px solid #337ab1;
-  color: #337ab1;
+  border: 2px solid blue;
+  color: blue;
   padding: 8px 18px;
   margin: 5px;
   border-radius: 20px;
-  font-size: 1rem;
 }
 
 .buttons {
@@ -76,19 +75,19 @@ body {
   width: 120px;
   padding: 12px;
   margin: 8px;
-  border: 2px solid #337ab1;
-  border-radius: 8px;
+  border: 2px solid blue;
+  border-radius: 20px;
   text-decoration: none;
   font-weight: bold;
   text-align: center;
 }
 
 .follow {
-  background-color: #337ab1;
+  background-color: blue;
   color: white;
 }
 
 .message {
   background-color: white;
-  color: #337ab1;
+  color: blue;
 }
